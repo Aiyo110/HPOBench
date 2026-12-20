@@ -1,3 +1,8 @@
+# 0.0.10 with a fix (not an official release)
+  * Fix the ML benchmarks (SVM, LR, RF, XGBoost, NN, HistGB):
+    `objective_function` trained on the training and the validation data. It trains on the training data now, so its
+    values change.
+
 # 0.0.10
   * Cartpole Benchmark Version 0.0.4:
     Fix: Pass the hp `entropy_regularization` to the PPO Agent. 

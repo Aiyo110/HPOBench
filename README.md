@@ -1,3 +1,5 @@
+> **This branch is HPOBench 0.0.10 with one fix. It is not an official release.** In 0.0.10 the ML benchmarks (SVM, LR, RF, XGBoost, NN, HistGB) train on the validation data on which they are scored. Here they train on the training data only. The same fix is proposed to the authors in [pull request 190](https://github.com/automl/HPOBench/pull/190). Everything else is as released. The container images are the authors' and do not have the fix.
+
 # HPOBench
 
 HPOBench is a library for providing benchmarks for (multi-fidelity) hyperparameter optimization and with a focus on reproducibility.
